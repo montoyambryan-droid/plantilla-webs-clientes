@@ -1,0 +1,15 @@
+{
+  "name": "plantilla-webs-clientes",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve site -l 3000",
+    "shots": "node scripts/capturas.mjs",
+    "test:visual": "playwright test",
+    "setup": "npm install && npx playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+capturas/
+.taste-skill/
+.taste-pro/
+.impeccable/cache/
+.claude/skills/impeccable/scripts/bin/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+.env*
