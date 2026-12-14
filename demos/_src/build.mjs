@@ -67,6 +67,7 @@ function img(id, { alt, sizes = '(max-width: 760px) 100vw, 50vw', eager = false,
   };
   const srcset = sizesAvail.map((w) => `${name(w)} ${w}w`).join(', ');
   const largest = sizesAvail.at(-1);
+  if (REMOTE) { const w = sizes === '100vw' ? largest : Math.min(largest, 960); return `<img class="${cls}" src="${name(w)}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`; }
   return `<img class="${cls}" src="${name(largest)}" srcset="${srcset}" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" data-source="stand-in">`;
 }
 
@@ -80,7 +81,7 @@ function copiarFotos(ids, dest) {
 
 function rating(r) {
   const v = parseFloat(r.replace(',', '.'));
-  const row = ICON.star.repeat(5);
+  const row = '★★★★★';
   return `<span class="stars__bg">${row}</span><span class="stars__fg" style="width:${(v / 5) * 100}%">${row}</span>`;
 }
 
@@ -226,7 +227,7 @@ function build(s) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${s.fuentes.url}&display=swap">
 <link rel="stylesheet" href="styles.css">
-<style>${vars}</style>
+<style>${vars}.stars{font:1.1rem/1 system-ui,sans-serif;letter-spacing:.06em}.reviews .stars{font-size:1.75rem}</style>
 </head>
 <body>
 <p class="ribbon"><span class="r-long">Propuesta de web para ${esc(s.corto)} · versión demo</span><span class="r-short">Versión demo</span></p>
@@ -256,8 +257,8 @@ requestAnimationFrame(()=>document.documentElement.classList.add('ready'));
 </body>
 </html>
 `;
-  writeFileSync(join(dest, 'index.html'), html);
-  writeFileSync(join(dest, 'styles.css'), baseCss);
+  writeFileSync(join(dest, 'index.html'), REMOTE ? html.replace(/\n\s*/g, '\n') : html);
+  writeFileSync(join(dest, 'styles.css'), REMOTE ? baseCss.replace(/\/\*[^*]*\*\//g, '').replace(/\n+/g, '') : baseCss);
   writeFileSync(join(dest, 'icons.svg'), SPRITE);
   return { slug: s.slug, nombre };
 }
