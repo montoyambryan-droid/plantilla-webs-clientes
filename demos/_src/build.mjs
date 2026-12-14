@@ -13,6 +13,13 @@ const prospectos = JSON.parse(readFileSync(join(here, 'prospectos.json'), 'utf8'
 const baseCss = readFileSync(join(here, 'base.css'), 'utf8');
 
 // Índice de fotos descargadas (photos.mjs fetch) con sus créditos.
+const REMOTE = process.argv.includes('--remote');
+const OUT = REMOTE ? '/tmp/deploy' : root;
+const urls = {};
+for (const t of readdirSync('/tmp/ph')) {
+  const fj = join('/tmp/ph', t, '.taste-skill/found.json');
+  if (existsSync(fj)) for (const p of JSON.parse(readFileSync(fj, 'utf8')).photos) urls[p.id] = p;
+}
 const fotos = {};
 for (const t of readdirSync(LIB)) {
   const cj = join(LIB, t, 'assets/img/credits.json');
@@ -41,13 +48,23 @@ const ICON = {
   mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v14H3V5Zm2 2v.5l7 4.6 7-4.6V7H5Zm14 2.9-7 4.6-7-4.6V17h14V9.9Z"/></svg>',
 };
 
+const SPRITE = '<svg xmlns="http://www.w3.org/2000/svg">' + Object.entries(ICON).map(([k, v]) => v.replace('<svg viewBox="0 0 24 24" aria-hidden="true">', `<symbol id="${k}" viewBox="0 0 24 24">`).replace('</svg>', '</symbol>')).join('') + '</svg>';
+for (const k of Object.keys(ICON)) ICON[k] = `<svg aria-hidden="true"><use href="icons.svg#${k}"/></svg>`;
+
 function img(id, { alt, sizes = '(max-width: 760px) 100vw, 50vw', eager = false, cls = '' } = {}) {
   const p = fotos[id];
   if (!p) throw new Error('foto no descargada: ' + id);
   const big = existsSync(join(p.dir, `photo-${id}-1280.webp`)) ? 1920 : 1280;
   const fileOf = (w) => (w === big ? `photo-${id}.webp` : `photo-${id}-${w}.webp`);
   const sizesAvail = [500, 960, 1280, 1920].filter((w) => w <= big && existsSync(join(p.dir, fileOf(w))));
-  const name = (w) => 'img/' + fileOf(w);
+  const name = (w) => {
+    if (!REMOTE) return 'img/' + fileOf(w);
+    const u = urls[id];
+    if (!u) throw new Error('sin url remota: ' + id);
+    if (w >= u.width) return u.url;
+    const m = u.url.match(/\/commons\/(.\/..)\/([^/?]+)/);
+    return `https://upload.wikimedia.org/wikipedia/commons/thumb/${m[1]}/${m[2]}/${w}px-${m[2]}`;
+  };
   const srcset = sizesAvail.map((w) => `${name(w)} ${w}w`).join(', ');
   const largest = sizesAvail.at(-1);
   return `<img class="${cls}" src="${name(largest)}" srcset="${srcset}" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" data-source="stand-in">`;
@@ -108,7 +125,7 @@ const ALT_EXTRA = {
 
 function build(s) {
   const p = prospectos.find((x) => Number(x['N°']) === s.n);
-  const dest = join(root, s.slug);
+  const dest = join(OUT, s.slug);
   rmSync(dest, { recursive: true, force: true });
   mkdirSync(dest, { recursive: true });
   const nombre = p.Negocio;
@@ -132,7 +149,7 @@ function build(s) {
   const redesHtml = redes.map(([n, u, i]) => `<a class="social" href="${esc(u)}" target="_blank" rel="noopener" aria-label="${n} de ${esc(s.corto)}">${i}<span>${n}</span></a>`).join('');
   const seguidores = p['Seguidores FB'] ? `<p class="reviews__extra">${esc(p['Seguidores FB'])} seguidores en Facebook</p>` : '';
   const ids = [s.fotos.hero, ...s.fotos.extra];
-  copiarFotos(ids, dest);
+  if (!REMOTE) copiarFotos(ids, dest);
   const ex = s.fotos.extra;
   const alt = (id) => ALT_EXTRA[id] || '';
 
@@ -209,6 +226,7 @@ function build(s) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${s.fuentes.url}&display=swap">
 <link rel="stylesheet" href="styles.css">
+<style>${vars}</style>
 </head>
 <body>
 <p class="ribbon"><span class="r-long">Propuesta de web para ${esc(s.corto)} · versión demo</span><span class="r-short">Versión demo</span></p>
@@ -239,7 +257,8 @@ requestAnimationFrame(()=>document.documentElement.classList.add('ready'));
 </html>
 `;
   writeFileSync(join(dest, 'index.html'), html);
-  writeFileSync(join(dest, 'styles.css'), vars + '\n' + baseCss);
+  writeFileSync(join(dest, 'styles.css'), baseCss);
+  writeFileSync(join(dest, 'icons.svg'), SPRITE);
   return { slug: s.slug, nombre };
 }
 
