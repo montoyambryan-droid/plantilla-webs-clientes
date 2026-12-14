@@ -71,6 +71,12 @@ function img(id, { alt, sizes = '(max-width: 760px) 100vw, 50vw', eager = false,
   return `<img class="${cls}" src="${name(largest)}" srcset="${srcset}" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" data-source="stand-in">`;
 }
 
+function autor(by) {
+  const t = by.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  const m = t.match(/by (.+?) on /);
+  return (m ? m[1] : t).split(/[,(]/)[0].trim();
+}
+
 function copiarFotos(ids, dest) {
   mkdirSync(join(dest, 'img'), { recursive: true });
   for (const id of ids) {
@@ -82,7 +88,7 @@ function copiarFotos(ids, dest) {
 function rating(r) {
   const v = parseFloat(r.replace(',', '.'));
   const row = '★★★★★';
-  return `<span class="stars__bg">${row}</span><span class="stars__fg" style="width:${(v / 5) * 100}%">${row}</span>`;
+  return `<span class="stars__bg">${row}</span><span class="stars__fg" style="width:${Math.round((v / 5) * 100)}%">${row}</span>`;
 }
 
 const ALT_EXTRA = {
@@ -206,7 +212,7 @@ function build(s) {
 
   const creditos = ids.map((id) => {
     const f = fotos[id];
-    return `<a href="${esc(f.page)}" target="_blank" rel="noopener">${esc(f.by.split(/[,(]/)[0].trim())}</a> (${esc(f.licence)})`;
+    return `<a href="${esc(f.page)}" target="_blank" rel="noopener">${esc(autor(f.by))}</a> (${esc(f.licence)})`;
   }).join(', ');
 
   const mobileBar = `<nav class="mbar" aria-label="Contacto rápido">${wa ? `<a href="${esc(wa)}" target="_blank" rel="noopener">${ICON.wa}<span>WhatsApp</span></a>` : ''}<a href="${telLink}">${ICON.tel}<span>Llamar</span></a></nav>`;
