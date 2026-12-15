@@ -137,7 +137,14 @@ function build(s) {
   mkdirSync(dest, { recursive: true });
   // Páginas rediseñadas a mano (p. ej. con la marca del cliente): se copian tal cual.
   const custom = join(dirname(fileURLToPath(import.meta.url)), 'custom', `${s.slug}.html`);
-  if (existsSync(custom)) { copyFileSync(custom, join(dest, 'index.html')); return s; }
+  if (existsSync(custom)) {
+    copyFileSync(custom, join(dest, 'index.html'));
+    // Las páginas del formato "marca" (generadas con marca.mjs) comparten hoja de estilos e iconos.
+    if (readFileSync(custom, 'utf8').includes('marca.css')) {
+      for (const f of ['marca.css', 'marca.svg']) copyFileSync(join(dirname(fileURLToPath(import.meta.url)), 'marca', f), join(dest, f));
+    }
+    return s;
+  }
   const nombre = p.Negocio;
   const tel = p['Teléfono'];
   const wa = p.WhatsApp ? `${p.WhatsApp}?text=${encodeURIComponent(`Hola ${s.corto}, quisiera información y agendar una cita.`)}` : '';

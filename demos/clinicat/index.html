@@ -1,66 +1,155 @@
 <!doctype html>
-<html lang="es-PE" data-layout="split">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CliniCat · Veterinaria en Trujillo</title>
+<title>CliniCat · Clínica veterinaria para gatos</title>
 <meta name="description" content="Atención pensada para felinos: menos estrés, más calma y el tiempo que cada gato necesita.">
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#f7f1ee">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
-<link rel="stylesheet" href="styles.css">
-<style>:root{--bg:#f7f1ee;--surface:#efe2dc;--ink:#2a2023;--muted:#685a5d;--accent:#9a3b52;--accent-ink:#ffffff;--line:#e3d2cb;--pop:#9a3b52;--radius:28px;--btn-radius:28px;--display:'Young Serif',Georgia,serif;--body:'Nunito Sans',system-ui,sans-serif;--display-w:400;--display-stretch:100%}.stars{font:1.1rem/1 system-ui,sans-serif;letter-spacing:.06em}.reviews .stars{font-size:1.75rem}</style>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#40121f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap">
+<link rel="stylesheet" href="marca.css">
+<style>:root{--c1:#40121f;--c2:#9a3b52;--acc:#ffb8a1;--acc-d:#e08a6f;--acc-ink:#40121f;--t1:#fbf1ee;--t2:#efd9d2;--ink:#2a2023;--ink2:#685a5d;--display:'Young Serif',Georgia,serif;--body:'Nunito Sans',system-ui,sans-serif;--dw:400;--r:20px;--r-lg:28px;--ri:14px;--rb:999px;--ease:cubic-bezier(.2,.8,.2,1)}</style>
 </head>
-<body>
-<p class="ribbon"><span class="r-long">Propuesta de web para CliniCat · versión demo</span><span class="r-short">Versión demo</span></p>
+<body class="dark">
+<p class="ribbon"><span class="l">Propuesta de web para CliniCat · versión demo</span><span class="s">Versión demo</span></p>
+
 <header class="top"><div class="wrap top__bar">
-  <a class="brand" href="#">CliniCat</a>
-  <nav class="top__nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#resenas">Reseñas</a><a href="#ubicacion">Ubicación</a></nav>
-  <a class="btn btn--small" href="tel:+5144661953"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>Llamar</span></a>
+  <a class="logo" href="#" aria-label="CliniCat, inicio"><svg class="" aria-hidden="true"><use href="marca.svg#cat"/></svg><span>CliniCat</span></a>
+  <nav class="nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#destacado">Gatitos</a><a href="#ubicacion">Ubicación</a></nav>
+  <a class="btn btn--acc btn--sm" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg><span>Agendar cita</span></a>
 </div></header>
+
 <main>
-<section class="hero hero--split"><div class="wrap hero__grid"><div class="hero__text">
-      <p class="kicker" data-enter>Clínica veterinaria para gatos · Trujillo</p>
-      <h1 data-enter>Una clínica que habla gato.</h1>
-      <p class="lede" data-enter>Atención pensada para felinos: menos estrés, más calma y el tiempo que cada gato necesita.</p>
-      <div class="actions" data-enter><a class="btn btn--primary" href="tel:+5144661953"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>Llamar para agendar</span></a></div>
-      <div data-enter><a class="rating" href="https://maps.google.com/?cid=4166606402211565174" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="5 de 5 estrellas"><span class="stars__bg">★★★★★</span><span class="stars__fg" style="width:100%">★★★★★</span></span><strong>5</strong><span>· 26 reseñas en Google</span></a></div></div><figure class="hero__media" data-enter><img class="" src="img/photo-f202695179.webp" srcset="img/photo-f202695179-500.webp 500w, img/photo-f202695179-960.webp 960w, img/photo-f202695179.webp 1280w" sizes="(max-width: 760px) 100vw, 50vw" alt="Gato atigrado en primer plano" fetchpriority="high" decoding="async" data-source="stand-in"></figure></div></section>
-<section class="services" id="servicios"><div class="wrap services__grid">
-      <div class="services__head"><h2>Solo gatos, por eso los entendemos</h2><p class="note">Servicios referenciales del rubro: se ajustan con CliniCat antes de publicar.</p><figure class="services__media"><img class="" src="img/photo-f199649562.webp" srcset="img/photo-f199649562-500.webp 500w, img/photo-f199649562-960.webp 960w, img/photo-f199649562.webp 1280w" sizes="(max-width: 760px) 100vw, 40vw" alt="Veterinaria examinando a un gato naranja" loading="lazy" decoding="async" data-source="stand-in"></figure></div>
-      <ol class="services__list"><li><span class="num">01</span><div><h3>Consulta felina</h3><p>Revisión completa a ritmo del gato, sin apuros.</p></div></li><li><span class="num">02</span><div><h3>Vacunas y desparasitación</h3><p>Triple felina, rabia y control de parásitos.</p></div></li><li><span class="num">03</span><div><h3>Esterilización</h3><p>Castración y esterilización con evaluación previa.</p></div></li><li><span class="num">04</span><div><h3>Laboratorio</h3><p>Análisis para chequeos y gatos mayores.</p></div></li><li><span class="num">05</span><div><h3>Odontología felina</h3><p>Limpieza dental y revisión de encías.</p></div></li><li><span class="num">06</span><div><h3>Nutrición</h3><p>Dietas para cada etapa y para gatos con condiciones especiales.</p></div></li></ol>
-    </div></section>
-<section class="gallery" aria-label="Fotos"><div class="wrap gallery__grid g2"><figure><img class="" src="img/photo-f169774582.webp" srcset="img/photo-f169774582-500.webp 500w, img/photo-f169774582-960.webp 960w, img/photo-f169774582.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" alt="Primer plano del rostro de un gato blanco y negro" loading="lazy" decoding="async" data-source="stand-in"></figure><figure><img class="" src="img/photo-f94885224.webp" srcset="img/photo-f94885224-500.webp 500w, img/photo-f94885224-960.webp 960w, img/photo-f94885224.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" alt="Gatito pequeño en las manos de una persona" loading="lazy" decoding="async" data-source="stand-in"></figure></div></section>
-<section class="reviews" id="resenas"><div class="wrap reviews__grid">
-      <div class="reviews__score"><span class="big">5</span><span class="stars" role="img" aria-label="5 de 5 estrellas"><span class="stars__bg">★★★★★</span><span class="stars__fg" style="width:100%">★★★★★</span></span></div>
-      <div class="reviews__text"><h2>26 personas ya nos calificaron en Google.</h2>
-        <p>Lee lo que dicen quienes ya nos visitaron y deja tu opinión después de tu cita.</p><p class="reviews__extra">619 seguidores en Facebook</p>
-        <a class="link" href="https://maps.google.com/?cid=4166606402211565174" target="_blank" rel="noopener">Leer las reseñas en Google Maps</a></div>
-    </div></section>
-<section class="visit" id="ubicacion"><div class="wrap visit__grid">
-      <div class="visit__text"><h2>Visítanos</h2>
-        <p class="address">Trujillo</p>
-        <p class="district">Trujillo, La Libertad</p>
-        <dl class="facts"><div><dt>Horario</dt><dd>[Por confirmar con el negocio]</dd></div><div><dt>Teléfono</dt><dd><a href="tel:+5144661953">(044) 661 953</a></dd></div></dl>
-        <div class="actions"><a class="btn btn--ghost" href="https://maps.google.com/?cid=4166606402211565174" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="icons.svg#pin"/></svg><span>Cómo llegar</span></a></div>
+<section class="hero"><div class="wrap hero__grid">
+  <div>
+    <span class="chip" data-in><svg class="i" aria-hidden="true"><use href="marca.svg#cat"/></svg>Clínica veterinaria para gatos · Trujillo</span>
+    <h1 data-in>Una clínica que <em>habla gato.</em></h1>
+    <p class="lede" data-in>Atención pensada para felinos: menos estrés, más calma y el tiempo que cada gato necesita.</p>
+    <div class="actions" data-in>
+      <a class="btn btn--acc" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg>Llamar al (044) 661 953</a>
+      <a class="btn btn--white" href="#ubicacion"><svg class="i" aria-hidden="true"><use href="marca.svg#pin"/></svg>Ver ubicación</a>
+    </div>
+    <ul class="facts" data-in>
+      <li><a href="https://maps.google.com/?cid=4166606402211565174" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> 5 · 26 reseñas en Google</a></li>
+      <li><svg class="i" aria-hidden="true"><use href="marca.svg#pin"/></svg><a href="#ubicacion">Trujillo</a></li>
+    </ul>
+  </div>
+  <figure class="hero__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Brown_tabby_cat_portrait_close_up_02.jpg/960px-Brown_tabby_cat_portrait_close_up_02.jpg" alt="Gato atigrado en primer plano" fetchpriority="high" decoding="async">
+    
+    <span class="badge"><b>5</b><span><span class="stars" aria-hidden="true">★★★★★</span><br>26 reseñas en Google</span></span>
+  </figure>
+</div></section>
+
+<section class="picker" id="servicios"><div class="wrap">
+  <div class="head" data-in>
+    <p class="eyebrow">Solo gatos, por eso los entendemos</p>
+    <h2>¿En qué te ayudamos hoy?</h2>
+    <p>Toca una opción y te comunicamos directo con nosotros.</p>
+  </div>
+  <ul class="tiles">
+    <li data-in><a class="tile tile--hot" href="tel:+5144661953"><span class="ico"><svg class="" aria-hidden="true"><use href="marca.svg#cat"/></svg></span><span><h3>Consulta felina</h3><p>Revisión completa a ritmo del gato, sin apuros.</p></span><svg class="i go" aria-hidden="true"><use href="marca.svg#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="tel:+5144661953"><span class="ico"><svg class="" aria-hidden="true"><use href="marca.svg#syringe"/></svg></span><span><h3>Vacunas y desparasitación</h3><p>Triple felina, rabia y control de parásitos.</p></span><svg class="i go" aria-hidden="true"><use href="marca.svg#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="tel:+5144661953"><span class="ico"><svg class="" aria-hidden="true"><use href="marca.svg#heart"/></svg></span><span><h3>Esterilización</h3><p>Castración y esterilización con evaluación previa.</p></span><svg class="i go" aria-hidden="true"><use href="marca.svg#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="tel:+5144661953"><span class="ico"><svg class="" aria-hidden="true"><use href="marca.svg#flask"/></svg></span><span><h3>Laboratorio</h3><p>Análisis para chequeos y gatos mayores.</p></span><svg class="i go" aria-hidden="true"><use href="marca.svg#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="tel:+5144661953"><span class="ico"><svg class="" aria-hidden="true"><use href="marca.svg#smile"/></svg></span><span><h3>Odontología felina</h3><p>Limpieza dental y revisión de encías.</p></span><svg class="i go" aria-hidden="true"><use href="marca.svg#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="tel:+5144661953"><span class="ico"><svg class="" aria-hidden="true"><use href="marca.svg#bag"/></svg></span><span><h3>Nutrición</h3><p>Dietas para cada etapa y para gatos con condiciones especiales.</p></span><svg class="i go" aria-hidden="true"><use href="marca.svg#arrow"/></svg></a></li>
+  </ul>
+  <p class="note">[PENDIENTE] Servicios referenciales del rubro: confirmar la lista y los precios con el negocio.</p>
+</div></section>
+
+<section class="band band--tint"><div class="wrap band__grid">
+  <figure class="band__media" data-in><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Stethoscope_examination_of_an_orange_cat_in_Newark%2C_New_Jersey.jpg/960px-Stethoscope_examination_of_an_orange_cat_in_Newark%2C_New_Jersey.jpg" alt="Veterinaria examinando a un gato naranja" loading="lazy" decoding="async"><span class="tag">Solo gatos</span></figure>
+  <div data-in>
+    <p class="eyebrow">Consulta felina</p>
+    <h2>Menos estrés, mejor diagnóstico.</h2>
+    <p>Un gato tranquilo se deja revisar mejor. Por eso la consulta va a su ritmo, sin apuros.</p>
+    <ul class="checks"><li>Revisión completa a su ritmo</li><li>Vacunas y desparasitación</li><li>Chequeo para gatos mayores</li></ul>
+    <a class="btn btn--main" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg>Agendar su consulta</a>
+  </div>
+</div></section>
+
+<section class="band band--flip" id="destacado"><div class="wrap band__grid">
+  <figure class="band__media" data-in><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Closeup_portrait_of_cat_and_its_whiskers.jpg/960px-Closeup_portrait_of_cat_and_its_whiskers.jpg" alt="Primer plano del rostro de un gato blanco y negro" loading="lazy" decoding="async"><span class="tag">Gatitos</span></figure>
+  <div data-in>
+    <p class="eyebrow">Primeros meses</p>
+    <h2>¿Llegó un gatito a casa?</h2>
+    <p>Te ayudamos con sus primeras vacunas, la desparasitación y lo que necesita saber la familia.</p>
+    <ul class="chips"><li>Primeras vacunas</li><li>Desparasitación</li><li>Esterilización</li><li>Nutrición</li></ul>
+    <a class="btn btn--main" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg>Preguntar por su primera visita</a>
+  </div>
+</div></section>
+
+<section class="steps"><div class="wrap">
+  <div class="head" data-in><p class="eyebrow">Así de fácil</p><h2>Tu cita en tres pasos</h2></div>
+  <ol>
+    <li data-in><h3>Llámanos</h3><p>Cuéntanos cómo está tu gato y qué necesita.</p></li>
+    <li data-in><h3>Elige el día</h3><p>Separamos una hora tranquila para su visita.</p></li>
+    <li data-in><h3>Llega en su transportadora</h3><p>Así viaja más seguro y llega con menos estrés.</p></li>
+  </ol>
+</div></section>
+
+<section class="visit" id="ubicacion"><div class="wrap">
+  <div class="head" data-in><p class="eyebrow">Ubicación</p><h2>Visítanos en Trujillo</h2></div>
+  <div class="sede" data-in>
+    <div class="sede__info">
+      <h3>CliniCat</h3>
+      <p class="addr">Trujillo · [PENDIENTE] dirección exacta</p>
+      <ul class="rows">
+        <li><span>Horario</span><b>[PENDIENTE] Por confirmar</b></li>
+        <li><span>Teléfono</span><b><a href="tel:+5144661953">(044) 661 953</a></b></li>
+        <li><span>Correo</span><b><a href="mailto:admin@clinicat.pe">admin@clinicat.pe</a></b></li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn--main" href="https://maps.google.com/?cid=4166606402211565174" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="marca.svg#pin"/></svg>Cómo llegar</a>
+        <a class="btn btn--acc" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg>Llamar</a>
       </div>
-      <div class="visit__map"><iframe title="Mapa de CliniCat" src="https://maps.google.com/maps?q=CliniCat%2C%20Trujillo%2C%20La%20Libertad%2C%20Per%C3%BA&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    </div></section>
-<section class="closing" id="contacto"><div class="wrap closing__grid">
-      <h2>¿Agendamos tu cita?</h2>
-      <div><div class="actions"><a class="btn btn--primary" href="tel:+5144661953"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>Llamar para agendar</span></a></div><a class="contact__line" href="mailto:admin@clinicat.pe"><svg aria-hidden="true"><use href="icons.svg#mail"/></svg><span>admin@clinicat.pe</span></a><div class="socials"><a class="social" href="https://www.facebook.com/CliniCat-101166049498024" target="_blank" rel="noopener" aria-label="Facebook de CliniCat"><svg aria-hidden="true"><use href="icons.svg#fb"/></svg><span>Facebook</span></a><a class="social" href="https://www.instagram.com/clinicat_tru/" target="_blank" rel="noopener" aria-label="Instagram de CliniCat"><svg aria-hidden="true"><use href="icons.svg#ig"/></svg><span>Instagram</span></a></div></div>
-    </div></section>
+    </div>
+    <div class="sede__map"><iframe title="Mapa de CliniCat" src="https://maps.google.com/maps?q=CliniCat%2C%20Trujillo&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+  <div class="rev__card" data-in>
+    <span class="rev__big">5<span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span></span>
+    <div><h2>26 personas ya nos calificaron en Google.</h2><p>Lee sus opiniones y deja la tuya después de tu visita.</p></div>
+    <a class="btn btn--acc" href="https://maps.google.com/?cid=4166606402211565174" target="_blank" rel="noopener">Leer reseñas</a>
+  </div>
+</div></section>
+
+<section class="closing"><div class="wrap">
+  <h2 data-in>¿Agendamos la visita <em>de tu gato?</em></h2>
+  <p data-in>Llámanos y separamos una hora tranquila para él.</p>
+  <div class="actions" data-in>
+    <a class="btn btn--acc" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg>Llamar al (044) 661 953</a>
+    
+  </div>
+  <div class="socials" data-in><a class="social" href="https://www.facebook.com/CliniCat-101166049498024" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="marca.svg#fb"/></svg>Facebook</a><a class="social" href="https://www.instagram.com/clinicat_tru/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="marca.svg#ig"/></svg>Instagram</a></div>
+</div></section>
 </main>
-<footer class="foot"><div class="wrap foot__grid">
-  <p class="brand">CliniCat</p>
+
+<footer class="foot"><div class="wrap">
+  <p class="logo"><svg class="" aria-hidden="true"><use href="marca.svg#cat"/></svg><span>CliniCat</span></p>
   <p>CliniCat · Trujillo</p>
-  <p class="small">Demo de propuesta, no es la web oficial del negocio. Servicios y horarios referenciales. Fotos de referencia (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Brown_tabby_cat_portrait_close_up_02.jpg" target="_blank" rel="noopener">Catzyofficial</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Stethoscope_examination_of_an_orange_cat_in_Newark,_New_Jersey.jpg" target="_blank" rel="noopener">Veterinarian Pet Alliance</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Closeup_portrait_of_cat_and_its_whiskers.jpg" target="_blank" rel="noopener">Annika of Nine</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:A_kitten_in_the_hand_(Flickr).jpg" target="_blank" rel="noopener">Leo Rodman</a> (CC0).</p>
+  <p>Demo de propuesta, no es la web oficial del negocio. [PENDIENTE] Logo oficial, horario y fotos propias. Fotos de referencia (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Brown_tabby_cat_portrait_close_up_02.jpg" target="_blank" rel="noopener">Catzyofficial</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Stethoscope_examination_of_an_orange_cat_in_Newark,_New_Jersey.jpg" target="_blank" rel="noopener">Veterinarian Pet Alliance</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Closeup_portrait_of_cat_and_its_whiskers.jpg" target="_blank" rel="noopener">Annika of Nine</a> (CC BY-SA 4.0).</p>
 </div></footer>
-<nav class="mbar" aria-label="Contacto rápido"><a href="tel:+5144661953"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>Llamar</span></a></nav>
+
+<nav class="mbar" aria-label="Contacto rápido">
+  
+  <a class="wa" href="tel:+5144661953"><svg class="i" aria-hidden="true"><use href="marca.svg#tel"/></svg>Llamar</a>
+  <a href="#ubicacion"><svg class="i" aria-hidden="true"><use href="marca.svg#pin"/></svg>Ubicación</a>
+</nav>
+
 <script>
-document.documentElement.classList.add('js');
-requestAnimationFrame(()=>document.documentElement.classList.add('ready'));
+(function(){
+  document.documentElement.classList.add('js');
+  var n=document.querySelectorAll('[data-in]');
+  if(!('IntersectionObserver' in window)){n.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  n.forEach(function(e){io.observe(e)});
+})();
 </script>
 </body>
 </html>
