@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CliniPets · Veterinaria especializada, Petshop y Spa en Trujillo</title>
+<meta name="description" content="Veterinaria especializada, petshop y spa con dos sedes en Trujillo. Abierto de lunes a sábado de 8 a. m. a 10 p. m. y domingos de 8 a. m. a 8 p. m. Agenda por WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5b1374">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mulish:wght@400;600;700;800&display=swap">
+<style>
+:root{
+  --p900:#3d0b52;--p800:#4f0f69;--p700:#5b1374;--p600:#7a1a92;--p500:#9b1fa6;--mag:#c21ba8;
+  --p100:#f6e9f9;--p50:#fbf5fc;
+  --lime:#cfe425;--lime-d:#b5cb12;--sun:#ffd21f;
+  --ink:#24102e;--ink2:#5a4763;--white:#fff;
+  --r:22px;--r-lg:36px;
+  --display:'Baloo 2',ui-rounded,system-ui,sans-serif;--body:'Mulish',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.6 var(--body);color:var(--ink);background:var(--p50);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.02;margin:0;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+svg.i{width:1.25em;height:1.25em;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ribbon */
+.ribbon{margin:0;background:var(--p900);color:#f3dcf7;font:700 .78rem/1 var(--body);letter-spacing:.04em;text-align:center;padding:.55rem 1rem}
+.ribbon .s{display:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--p700);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top__bar{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{min-height:44px;font:800 1.85rem/1 var(--display);text-decoration:none;color:var(--lime);letter-spacing:-.02em;display:flex;align-items:center;gap:0;
+  text-shadow:0 2px 0 var(--p900)}
+.logo b{color:var(--sun);font-weight:800}
+.nav{display:flex;gap:.25rem;margin-left:auto}
+.nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:.7rem .85rem;border-radius:999px;min-height:44px;display:flex;align-items:center}
+.nav a:hover{background:rgba(255,255,255,.1)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:.8rem 1.4rem;border-radius:999px;
+  font:800 1.02rem/1.1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;
+  transition:transform .18s var(--ease),background-color .18s,box-shadow .18s}
+.btn:active{transform:scale(.97)}
+.btn--lime{background:var(--lime);color:var(--p900);box-shadow:0 6px 0 var(--lime-d)}
+.btn--lime:hover{background:#dbef3a}
+.btn--line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn--line:hover{background:rgba(255,255,255,.1)}
+.btn--purple{background:var(--p700);color:#fff;box-shadow:0 6px 0 var(--p900)}
+.btn--purple:hover{background:var(--p600)}
+.btn--sm{min-height:2.75rem;padding:.55rem 1.05rem;font-size:.95rem;box-shadow:none}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(120% 90% at 85% 10%,var(--mag) 0%,transparent 55%),linear-gradient(160deg,var(--p600),var(--p800) 70%)}
+.hero__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4rem 0 5rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);border-radius:999px;padding:.45rem .9rem;font-weight:700;font-size:.9rem}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);margin:1.1rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.lede{font-size:1.15rem;max-width:34rem;margin:0 0 1.75rem;color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:.85rem}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem;padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:.5rem;background:rgba(61,11,82,.45);border-radius:14px;padding:.6rem .85rem;font-weight:700;font-size:.95rem}
+.facts a{text-decoration:none}
+.dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(207,228,37,.25)}
+.dot.off{background:#ff9aa8;box-shadow:0 0 0 4px rgba(255,154,168,.25)}
+.stars{color:var(--sun);letter-spacing:.05em;font-family:system-ui,sans-serif}
+.hero__media{position:relative;margin:0}
+.hero__media img{width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:48% 52% 44% 56% / 46% 42% 58% 54%;border:8px solid rgba(255,255,255,.16)}
+.sticker{position:absolute;left:-1rem;bottom:2rem;background:var(--lime);color:var(--p900);border-radius:20px;padding:.8rem 1.1rem;font:800 1.05rem/1.15 var(--display);
+  transform:rotate(-4deg);box-shadow:0 10px 30px rgba(36,16,46,.35);max-width:15rem}
+.sticker small{display:block;font:700 .8rem/1.3 var(--body)}
+.sticker2{position:absolute;right:.5rem;top:1.5rem;background:#fff;color:var(--p700);border-radius:999px;padding:.55rem .95rem;font:800 .95rem/1 var(--display);transform:rotate(5deg);box-shadow:0 10px 24px rgba(36,16,46,.3)}
+.wave{display:block;width:100%;height:48px;margin-top:-47px;position:relative}
+
+/* section heads */
+section{scroll-margin-top:4.5rem}
+.head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{font:800 .85rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mag);margin:0 0 .75rem}
+.head h2{font-size:clamp(2rem,4vw,3.1rem);color:var(--p800)}
+.head p{color:var(--ink2);margin:.75rem 0 0;font-size:1.05rem}
+
+/* service picker */
+.picker{padding:4.5rem 0 4rem}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;height:100%;padding:1.35rem 1.25rem 1.25rem;background:#fff;border-radius:var(--r);
+  text-decoration:none;border:2px solid var(--p100);transition:transform .2s var(--ease),border-color .2s,box-shadow .2s;position:relative}
+.tile:hover{transform:translateY(-3px);border-color:var(--p500);box-shadow:0 14px 30px -14px rgba(91,19,116,.45)}
+.tile:active{transform:scale(.98)}
+.ico{width:3.6rem;height:3.6rem;border-radius:50%;display:grid;place-items:center;color:#fff;
+  background:radial-gradient(circle at 30% 25%,var(--mag),var(--p700) 75%);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--p100)}
+.ico svg{width:1.8rem;height:1.8rem}
+.tile h3{font-size:1.35rem;color:var(--p800)}
+.tile p{margin:0;color:var(--ink2);font-size:.95rem;line-height:1.45}
+.tile .go{margin-top:auto;display:flex;align-items:center;gap:.4rem;font-weight:800;font-size:.9rem;color:var(--p600)}
+.tile--hot{background:var(--p700);border-color:var(--p700)}
+.tile--hot h3{color:var(--lime)}
+.tile--hot p,.tile--hot .go{color:#fff}
+.tile--hot .ico{background:var(--lime);color:var(--p800);box-shadow:none}
+.note{font-size:.85rem;color:var(--ink2);margin:1.25rem 0 0}
+
+/* feature bands */
+.band{padding:4.5rem 0}
+.band--tint{background:var(--p100)}
+.band__grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.band--flip .band__media{order:2}
+.band__media{margin:0;position:relative}
+.band__media img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r-lg)}
+.band__media .tag{position:absolute;right:1rem;bottom:1rem;background:var(--p700);color:#fff;border-radius:999px;padding:.5rem 1rem;font:800 .9rem/1 var(--body)}
+.band h2{font-size:clamp(2rem,4vw,3rem);color:var(--p800);margin-bottom:1rem}
+.band p{color:var(--ink2);margin:0 0 1.25rem}
+.checks{list-style:none;padding:0;margin:0 0 1.75rem;display:grid;gap:.65rem}
+.checks li{display:flex;gap:.7rem;align-items:flex-start;font-weight:600}
+.checks li::before{content:"";flex:none;width:1.4rem;height:1.4rem;margin-top:.1rem;border-radius:50%;
+  background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%233d0b52' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/70% no-repeat}
+
+/* steps */
+.steps{padding:4.5rem 0;background:var(--p800);color:#fff}
+.steps .head h2{color:#fff}
+.steps .eyebrow{color:var(--lime)}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;counter-reset:s}
+.steps li{background:rgba(255,255,255,.07);border-radius:var(--r);padding:1.5rem;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:var(--lime);color:var(--p900);font:800 1.5rem/1 var(--display);margin-bottom:1rem}
+.steps h3{font-size:1.4rem;margin-bottom:.4rem}
+.steps p{margin:0;color:#fff}
+
+/* sedes */
+.sedes{padding:4.5rem 0}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.tab{font:800 1rem/1 var(--body);min-height:3rem;padding:.75rem 1.25rem;border-radius:999px;border:2px solid var(--p700);background:#fff;color:var(--p700);cursor:pointer;transition:background-color .18s,color .18s}
+.tab[aria-selected="true"]{background:var(--p700);color:#fff}
+.sede{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:#fff;border-radius:var(--r-lg);overflow:hidden;border:2px solid var(--p100)}
+.sede[hidden]{display:none}
+.sede__info{padding:2rem}
+.sede h3{font-size:1.9rem;color:var(--p800)}
+.addr{font-size:1.1rem;font-weight:700;margin:.5rem 0 1.5rem}
+.hours{width:100%;border-collapse:collapse;margin-bottom:1.5rem}
+.hours th,.hours td{text-align:left;padding:.65rem 0;border-bottom:1px solid var(--p100);font-size:1rem}
+.hours td{text-align:right;font-weight:800;color:var(--p800)}
+.hours tr.today th,.hours tr.today td{color:var(--mag)}
+.sede__map{min-height:22rem;background:var(--p100)}
+.sede__map iframe{width:100%;height:100%;min-height:22rem;border:0;display:block}
+
+/* reviews */
+.rev{padding:1rem 0 4.5rem}
+.rev__card{display:grid;grid-template-columns:auto 1fr auto;gap:2.5rem;align-items:center;background:linear-gradient(135deg,var(--sun),var(--lime));border-radius:var(--r-lg);padding:2.25rem 2.5rem;color:var(--p900)}
+.rev__big{font:800 5.5rem/.85 var(--display)}
+.rev__card .stars{color:var(--p800);font-size:1.6rem;display:block;margin-top:.35rem}
+.rev__card h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.rev__card p{margin:.4rem 0 0;font-weight:700}
+
+/* closing */
+.closing{background:var(--p700);color:#fff;padding:4.5rem 0;text-align:center}
+.closing h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:.75rem}
+.closing h2 em{font-style:normal;color:var(--lime)}
+.closing p{margin:0 auto 2rem;max-width:34rem}
+.closing .actions{justify-content:center}
+.socials{display:flex;justify-content:center;gap:.75rem;margin-top:2rem}
+.social{display:inline-flex;align-items:center;gap:.5rem;min-height:2.9rem;padding:.6rem 1.1rem;border-radius:999px;background:rgba(255,255,255,.12);text-decoration:none;font-weight:700}
+.social:hover{background:rgba(255,255,255,.2)}
+
+.foot{background:var(--p900);color:#ead3f0;padding:2.5rem 0 3rem;font-size:.88rem}
+.foot .logo{font-size:1.5rem;margin-bottom:.75rem}
+.foot p{margin:.35rem 0}
+.foot a{color:#fff}
+
+/* mobile bar */
+.mbar{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:30;display:none;gap:.5rem;padding:.5rem;border-radius:999px;background:var(--p900);box-shadow:0 12px 30px rgba(36,16,46,.4)}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:3rem;border-radius:999px;text-decoration:none;font-weight:800;color:#fff;font-size:.95rem}
+.mbar a.wa{background:var(--lime);color:var(--p900);flex:1.4}
+
+/* motion */
+@media (prefers-reduced-motion:no-preference){
+  .js [data-in]{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .js .in[data-in],.js .in [data-in]{opacity:1;transform:none}
+  .sticker{animation:pop .5s .35s var(--ease) both}
+  @keyframes pop{from{opacity:0;transform:rotate(-4deg) scale(.85)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* responsive */
+@media (max-width:1000px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .hero__grid{gap:2rem}
+}
+@media (max-width:820px){
+  .nav{display:none}
+  .top__bar .btn{margin-left:auto}
+  .hero__grid,.band__grid,.sede{grid-template-columns:1fr}
+  .hero__grid{padding:1.75rem 0 4.5rem}
+  .hero h1{margin-top:.9rem}
+  .hero__media{max-width:22rem;margin-inline:auto;width:100%}
+  .band--flip .band__media{order:0}
+  .steps ol{grid-template-columns:1fr}
+  .rev__card{grid-template-columns:auto 1fr;gap:1.25rem 1.5rem;padding:1.75rem}
+  .rev__card .btn{grid-column:1/-1}
+  .mbar{display:flex}
+  .foot{padding-bottom:7rem}
+  .ribbon .l{display:none}.ribbon .s{display:inline}
+}
+@media (max-width:520px){
+  .wrap{width:calc(100% - 2rem)}
+  .tiles{grid-template-columns:1fr 1fr;gap:.7rem}
+  .tile{padding:1rem .9rem;gap:.6rem}
+  .tile h3{font-size:1.12rem}
+  .tile p{display:none}
+  .ico{width:3rem;height:3rem}.ico svg{width:1.5rem;height:1.5rem}
+  .actions .btn{flex:1 1 100%}
+  .sticker{left:0;bottom:.5rem;font-size:.95rem}
+  .sede__info{padding:1.5rem}
+  .rev__big{font-size:4.2rem}
+  .logo{font-size:1.6rem}
+  .top__bar .btn span{display:none}
+  .top__bar .btn{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.2-1.5 1.5-1.5h1.5V4.4a20 20 0 0 0-2.3-.1c-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21 8.1c0-1.5-.5-2.8-1.5-3.7-1-1-2.2-1.4-3.7-1.5H8.2C6.7 3 5.4 3.4 4.5 4.4 3.5 5.3 3 6.6 3 8.1v7.8c0 1.5.5 2.8 1.5 3.7 1 1 2.2 1.4 3.7 1.5h7.6c1.5 0 2.8-.5 3.7-1.5 1-1 1.4-2.2 1.5-3.7V8.1Zm-2 9.6a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.3.4s-4.1.1-5.3-.4A3 3 0 0 1 5 17.7c-.5-1.2-.4-4-.4-5.3s-.1-4.1.4-5.3A3 3 0 0 1 6.7 5.4c1.2-.5 4-.4 5.3-.4s4.1-.1 5.3.4A3 3 0 0 1 19 7.1c.5 1.2.4 4 .4 5.3s.1 4.1-.4 5.3Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+<symbol id="steth" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2"/></g></symbol>
+<symbol id="syringe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4M17 7l-9.5 9.5L4 17l.5-3.5L14 4M15 3l6 6M9 11l2 2M12 8l2 2M4 17l-2 5 5-2"/></g></symbol>
+<symbol id="ribbon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 13c-2.5-3-4-5.4-4-7.3a4 4 0 0 1 8 0C16 7.6 14.5 10 12 13Zm0 0-5 8m5-8 5 8"/></symbol>
+<symbol id="bath" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18v2a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-2Z"/><path d="M6 12V5a2 2 0 0 1 3.7-1"/><circle cx="13" cy="6" r="1.4"/><circle cx="17" cy="8" r="1"/><circle cx="15.5" cy="3.5" r=".8"/></g></symbol>
+<symbol id="cat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l3 4h8l3-4v9a7 7 0 0 1-14 0V4Z"/><path d="M9.5 13h.01M14.5 13h.01M11 16h2"/></g></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/><path d="M12 9v6M9 12h6"/></g></symbol>
+<symbol id="moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M8.5 17h7l-3-7H9M15 6h3l2 8M4 11h5"/></g></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></g></symbol>
+<symbol id="paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6" cy="10" rx="2" ry="2.6"/><ellipse cx="10" cy="5.8" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.8" rx="2" ry="2.6"/><ellipse cx="18.5" cy="10" rx="2" ry="2.6"/><path d="M12.2 11.5c-3 0-6 4.5-6 6.6 0 1.6 1.3 2.4 2.7 2.4 1.3 0 2-.6 3.3-.6s2 .6 3.3.6c1.4 0 2.7-.8 2.7-2.4 0-2.1-3-6.6-6-6.6Z"/></g></symbol>
+</svg>
+
+<p class="ribbon"><span class="l">Propuesta de web para CliniPets · versión demo</span><span class="s">Versión demo</span></p>
+
+<header class="top"><div class="wrap top__bar">
+  <a class="logo" href="#" aria-label="CliniPets, inicio">Clini<b>Pets</b></a>
+  <nav class="nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#oncologia">Oncología</a><a href="#grooming">Spa</a><a href="#sedes">Sedes y horario</a></nav>
+  <a class="btn btn--lime btn--sm" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg><span>Agendar cita</span></a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero__grid">
+  <div>
+    <span class="chip" data-in><svg class="i" aria-hidden="true"><use href="#paw"/></svg>Veterinaria especializada · Petshop y Spa</span>
+    <h1 data-in>Tu engreído, <em>en las mejores manos.</em></h1>
+    <p class="lede" data-in>Consultas, oncología veterinaria, baños y grooming en dos sedes de Trujillo. Escríbenos por WhatsApp y te ayudamos a elegir el servicio y la hora.</p>
+    <div class="actions" data-in>
+      <a class="btn btn--lime" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Agendar por WhatsApp</a>
+      <a class="btn btn--line" href="tel:+51984918672"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>Llamar</a>
+    </div>
+    <ul class="facts" data-in>
+      <li id="estado"><span class="dot" aria-hidden="true"></span><span>L a S 8 a. m. a 10 p. m. · D 8 a. m. a 8 p. m.</span></li>
+      <li><a href="https://maps.google.com/?cid=2567558246556582900" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> 4,8 · 96 reseñas en Google</a></li>
+      <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg><a href="#sedes">2 sedes en Trujillo</a></li>
+    </ul>
+  </div>
+  <figure class="hero__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._%2851687314898%29.jpg/960px-Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._%2851687314898%29.jpg" alt="Veterinaria auscultando a un perro maltés" fetchpriority="high" decoding="async">
+    <span class="sticker">Oncología veterinaria<small>Detección temprana y acompañamiento</small></span>
+    <span class="sticker2">💜 Perros y gatos</span>
+  </figure>
+</div>
+<svg class="wave" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf5fc" d="M0 48h1440V20c-240 26-480 30-720 12S240 0 0 18v30Z"/></svg>
+</section>
+
+<section class="picker" id="servicios"><div class="wrap">
+  <div class="head" data-in>
+    <p class="eyebrow">Servicios</p>
+    <h2>¿Qué necesita tu mascota hoy?</h2>
+    <p>Toca una opción y se abre WhatsApp con tu consulta ya escrita.</p>
+  </div>
+  <ul class="tiles">
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20agendar%20una%20consulta%20veterinaria." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#steth"/></svg></span><h3>Consulta</h3><p>Revisión completa, diagnóstico y tratamiento.</p><span class="go">Agendar <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile tile--hot" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20informaci%C3%B3n%20sobre%20oncolog%C3%ADa%20veterinaria." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#ribbon"/></svg></span><h3>Oncología</h3><p>Evaluación preventiva y tratamiento.</p><span class="go">Consultar <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20separar%20un%20ba%C3%B1o%20o%20grooming." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#bath"/></svg></span><h3>Baños y grooming</h3><p>Baño, corte y spa según su raza.</p><span class="go">Separar turno <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20vacunar%20o%20desparasitar%20a%20mi%20mascota." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#syringe"/></svg></span><h3>Vacunas</h3><p>Vacunas y desparasitación al día.</p><span class="go">Agendar <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20una%20cita%20para%20mi%20gato." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#cat"/></svg></span><h3>Gatitos</h3><p>Atención pensada para gatos.</p><span class="go">Agendar <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Seguro%20Vet." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#shield"/></svg></span><h3>Seguro Vet</h3><p>Pregunta por la cobertura y los planes.</p><span class="go">Informarme <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20pedir%20un%20delivery." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#moto"/></svg></span><h3>Delivery</h3><p>Alimento y productos hasta tu casa.</p><span class="go">Pedir <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20consultar%20por%20productos%20del%20petshop." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#bag"/></svg></span><h3>Petshop</h3><p>Alimento, accesorios y farmacia.</p><span class="go">Consultar <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></span></a></li>
+  </ul>
+  <p class="note">[PENDIENTE] Descripciones referenciales: se ajustan con CliniPets antes de publicar.</p>
+</div></section>
+
+<section class="band band--tint" id="oncologia"><div class="wrap band__grid">
+  <figure class="band__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Stethoscope_examination_of_a_white_dog_in_Newark%2C_New_Jersey.jpg/960px-Stethoscope_examination_of_a_white_dog_in_Newark%2C_New_Jersey.jpg" alt="Veterinaria examinando a un perro blanco con estetoscopio" loading="lazy" decoding="async">
+    <span class="tag">Oncología veterinaria</span>
+  </figure>
+  <div data-in>
+    <p class="eyebrow">Especialidad</p>
+    <h2>¿Notaste un cambio en él? Revisarlo a tiempo hace la diferencia.</h2>
+    <p>Un bulto nuevo, menos apetito o cansancio son motivos para una evaluación. Te acompañamos desde el diagnóstico hasta la recuperación.</p>
+    <ul class="checks">
+      <li>Evaluación preventiva y chequeo de bultos</li>
+      <li>Exámenes de laboratorio para decidir con datos</li>
+      <li>Plan de tratamiento explicado a la familia</li>
+    </ul>
+    <a class="btn btn--purple" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20preventiva." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Agenda su evaluación preventiva</a>
+  </div>
+</div></section>
+
+<section class="band band--flip" id="grooming"><div class="wrap band__grid">
+  <figure class="band__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Dog_Stylin%27_%283406880422%29.jpg/960px-Dog_Stylin%27_%283406880422%29.jpg" alt="Groomer secando a un perro pequeño en la mesa de grooming" loading="lazy" decoding="async">
+    <span class="tag">Spa y grooming</span>
+  </figure>
+  <div data-in>
+    <p class="eyebrow">Spa</p>
+    <h2>Sale del spa limpio, peinado y feliz.</h2>
+    <p>Baños, cortes y cuidado del pelaje con productos para su tipo de piel. Separa tu turno y te avisamos cuando esté listo.</p>
+    <ul class="checks">
+      <li>Baño de rutina o medicado</li>
+      <li>Corte según la raza</li>
+      <li>Corte de uñas y limpieza de oídos</li>
+    </ul>
+    <a class="btn btn--purple" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20separar%20un%20turno%20de%20grooming." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Separar turno de grooming</a>
+  </div>
+</div></section>
+
+<section class="steps"><div class="wrap">
+  <div class="head" data-in><p class="eyebrow">Así de fácil</p><h2>Tu cita en tres pasos</h2></div>
+  <ol>
+    <li data-in><h3>Escríbenos</h3><p>Por WhatsApp o llamada, cuéntanos qué necesita tu mascota.</p></li>
+    <li data-in><h3>Elige sede y hora</h3><p>Fátima o Los Jardines del Golf, el día que te acomode.</p></li>
+    <li data-in><h3>Te esperamos</h3><p>Llega a tu hora. Si tu mascota es nueva, trae su carné de vacunas.</p></li>
+  </ol>
+</div></section>
+
+<section class="sedes" id="sedes"><div class="wrap">
+  <div class="head" data-in><p class="eyebrow">Sedes y horario</p><h2>Elige la sede más cerca de ti</h2></div>
+  <div class="tabs" role="tablist" aria-label="Sedes">
+    <button class="tab" role="tab" id="t-fatima" aria-controls="p-fatima" aria-selected="true">Sede Fátima</button>
+    <button class="tab" role="tab" id="t-golf" aria-controls="p-golf" aria-selected="false" tabindex="-1">Sede Los Jardines del Golf</button>
+  </div>
+  <div class="sede" role="tabpanel" id="p-fatima" aria-labelledby="t-fatima">
+    <div class="sede__info">
+      <h3>Sede Fátima</h3>
+      <p class="addr">Av. Fátima 596, Urb. California, Víctor Larco Herrera</p>
+      <table class="hours"><tbody>
+        <tr data-d="1-6"><th scope="row">Lunes a sábado</th><td>8 a. m. a 10 p. m.</td></tr>
+        <tr data-d="0"><th scope="row">Domingo</th><td>8 a. m. a 8 p. m.</td></tr>
+      </tbody></table>
+      <div class="actions">
+        <a class="btn btn--purple" href="https://maps.google.com/?cid=2567558246556582900" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+        <a class="btn btn--lime" href="tel:+51984918672"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>984 918 672</a>
+      </div>
+    </div>
+    <div class="sede__map"><iframe title="Mapa de CliniPets, sede Fátima" data-src="https://maps.google.com/maps?q=CliniPets%20Veterinaria%2C%20Av.%20F%C3%A1tima%20596%2C%20V%C3%ADctor%20Larco%20Herrera&amp;z=16&amp;output=embed" src="https://maps.google.com/maps?q=CliniPets%20Veterinaria%2C%20Av.%20F%C3%A1tima%20596%2C%20V%C3%ADctor%20Larco%20Herrera&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+  <div class="sede" role="tabpanel" id="p-golf" aria-labelledby="t-golf" hidden>
+    <div class="sede__info">
+      <h3>Sede Los Jardines del Golf</h3>
+      <p class="addr">Urb. Los Jardines del Golf Mz. 04 Lote 17, Trujillo</p>
+      <table class="hours"><tbody>
+        <tr data-d="1-6"><th scope="row">Lunes a sábado</th><td>8 a. m. a 10 p. m.</td></tr>
+        <tr data-d="0"><th scope="row">Domingo</th><td>8 a. m. a 8 p. m.</td></tr>
+      </tbody></table>
+      <div class="actions">
+        <a class="btn btn--purple" href="https://www.google.com/maps/search/?api=1&amp;query=CliniPets%20Los%20Jardines%20del%20Golf%20Trujillo" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+        <a class="btn btn--lime" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20una%20cita%20en%20la%20sede%20Los%20Jardines%20del%20Golf." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+      </div>
+    </div>
+    <div class="sede__map"><iframe title="Mapa de CliniPets, sede Los Jardines del Golf" data-src="https://maps.google.com/maps?q=CliniPets%2C%20Los%20Jardines%20del%20Golf%2C%20Trujillo&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+  <p class="note">Horario tomado de su perfil de Instagram. [PENDIENTE] Confirmar si ambas sedes atienden en el mismo horario.</p>
+</div></section>
+
+<section class="rev"><div class="wrap">
+  <div class="rev__card" data-in>
+    <span class="rev__big">4,8<span class="stars" role="img" aria-label="4,8 de 5 estrellas">★★★★★</span></span>
+    <div><h2>96 familias ya nos calificaron en Google.</h2><p>Y más de 4 mil nos siguen en Instagram.</p></div>
+    <a class="btn btn--purple" href="https://maps.google.com/?cid=2567558246556582900" target="_blank" rel="noopener">Leer reseñas</a>
+  </div>
+</div></section>
+
+<section class="closing"><div class="wrap">
+  <h2 data-in>¿Agendamos su cita? <em>Te respondemos por WhatsApp.</em></h2>
+  <p data-in>Cuéntanos qué necesita tu mascota y en qué sede prefieres atenderte.</p>
+  <div class="actions" data-in>
+    <a class="btn btn--lime" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Agendar por WhatsApp</a>
+    <a class="btn btn--line" href="tel:+51984918672"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>Llamar al 984 918 672</a>
+  </div>
+  <div class="socials">
+    <a class="social" href="https://www.instagram.com/clinipetsoficial/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#ig"/></svg>Instagram</a>
+    <a class="social" href="https://www.facebook.com/Clinipets-Trujillo-540131919390116" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p class="logo">Clini<b>Pets</b></p>
+  <p>Veterinaria especializada, Petshop y Spa · Av. Fátima 596 y Los Jardines del Golf Mz. 04 Lt. 17, Trujillo</p>
+  <p>Demo de propuesta, no es la web oficial del negocio. [PENDIENTE] Logo oficial y fotos propias de CliniPets. Fotos de referencia (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._(51687314898).jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Stethoscope_examination_of_a_white_dog_in_Newark,_New_Jersey.jpg" target="_blank" rel="noopener">Veterinarian Pet Alliance</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Dog_Stylin%27_(3406880422).jpg" target="_blank" rel="noopener">japanese_craft_construction</a> (CC BY 2.0).</p>
+</div></footer>
+
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="wa" href="https://wa.me/51969404147?text=Hola%20CliniPets%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+  <a href="tel:+51984918672"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>Llamar</a>
+  <a href="#sedes"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Sedes</a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement;d.classList.add('js');
+  // Abierto / cerrado según la hora de Lima
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Lima',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+    var wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));
+    var h=(+g('hour')%24)+(+g('minute'))/60, close=wd===0?20:22, open=h>=8&&h<close;
+    var el=document.getElementById('estado');
+    el.querySelector('span:last-child').textContent=open?('Abierto ahora · cierra a las '+(close===22?'10':'8')+' p. m.'):'Cerrado ahora · abrimos a las 8 a. m.';
+    if(!open)el.querySelector('.dot').classList.add('off');
+    document.querySelectorAll('.hours tr').forEach(function(tr){var r=tr.dataset.d;if((r==='0'&&wd===0)||(r==='1-6'&&wd>0))tr.classList.add('today')});
+  }catch(e){}
+  // Pestañas de sedes
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;var pn=document.getElementById(x.getAttribute('aria-controls'));pn.hidden=!on;if(on){var f=pn.querySelector('iframe');if(!f.getAttribute('src'))f.src=f.dataset.src}})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus()}})});
+  // Entrada al hacer scroll
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('[data-in]').forEach(function(n){io.observe(n)});
+  }else{document.querySelectorAll('[data-in]').forEach(function(n){n.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
