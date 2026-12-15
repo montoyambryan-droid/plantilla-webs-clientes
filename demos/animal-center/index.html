@@ -1,61 +1,335 @@
 <!doctype html>
-<html lang="es-PE" data-layout="type">
+<html lang="es-PE">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Animal Center Veterinaria · Veterinaria en Trujillo</title>
-<meta name="description" content="Consultas, vacunas, cirugía y baños en Manuel Seoane 899. Escríbenos y coordinamos la atención.">
+<title>Animal Center Veterinaria · Manuel Seoane 899, Trujillo</title>
+<meta name="description" content="Veterinaria y petshop en Manuel Seoane 899, Trujillo. Consulta, vacunas, esterilización, cirugía y todo para tu mascota. Agenda por WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#fff8f0">
+<meta name="theme-color" content="#0e6f86">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="styles.css">
-<style>:root{--bg:#fff8f0;--surface:#ffe9d3;--ink:#231a14;--muted:#6a594c;--accent:#d9600b;--accent-ink:#ffffff;--line:#f0d8bf;--pop:#d9600b;--radius:22px;--btn-radius:22px;--display:'Familjen Grotesk',Georgia,serif;--body:'Familjen Grotesk',system-ui,sans-serif;--display-w:700;--display-stretch:100%}.stars{font:1.1rem/1 system-ui,sans-serif;letter-spacing:.06em}.reviews .stars{font-size:1.75rem}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap">
+<style>
+:root{--teal:#0e8fa6;--teal-d:#0e6f86;--navy:#0b3a4f;--green:#5cb82e;--green-d:#46961f;--mint:#e8f6ee;--sky:#e6f4f8;--ink:#10262f;--ink2:#4b5f66;--r:20px;--r-lg:32px;
+--display:'Outfit',system-ui,sans-serif;--body:'Nunito Sans',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.6 var(--body);color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.04;margin:0;letter-spacing:-.015em}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+svg.i{width:1.25em;height:1.25em;flex:none}
+.ribbon{margin:0;background:var(--navy);color:#dff3f8;font:700 .78rem/1 var(--body);letter-spacing:.04em;text-align:center;padding:.55rem 1rem}
+.ribbon .s{display:none}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e3eef1}
+.top__bar{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{display:flex;align-items:center;gap:.55rem;min-height:44px;text-decoration:none;color:var(--teal-d);font:800 1.45rem/1 var(--display)}
+.logo .cross{width:2.1rem;height:2.1rem;flex:none}
+.logo em{font-style:italic;font-weight:500;color:var(--green-d);margin-right:.25em}
+.nav{display:flex;gap:.25rem;margin-left:auto}
+.nav a{text-decoration:none;font-weight:800;font-size:.95rem;padding:.7rem .85rem;border-radius:999px;min-height:44px;display:flex;align-items:center;color:var(--navy)}
+.nav a:hover{background:var(--sky)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:.8rem 1.4rem;border-radius:16px;font:800 1.02rem/1.1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s var(--ease),background-color .18s}
+.btn:active{transform:scale(.97)}
+.btn--green{background:var(--green);color:#fff;box-shadow:0 5px 0 var(--green-d)}
+.btn--green:hover{background:#66c535}
+.btn--teal{background:var(--teal-d);color:#fff;box-shadow:0 5px 0 var(--navy)}
+.btn--teal:hover{background:var(--teal)}
+.btn--ghost{border-color:var(--teal-d);color:var(--teal-d);background:#fff}
+.btn--ghost:hover{background:var(--sky)}
+.btn--white{border-color:rgba(255,255,255,.7);color:#fff}
+.btn--white:hover{background:rgba(255,255,255,.12)}
+.btn--sm{min-height:2.75rem;padding:.55rem 1rem;font-size:.95rem;box-shadow:none}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky),#fff 85%)}
+.hero::before{content:"";position:absolute;right:-8rem;top:-6rem;width:34rem;height:34rem;background:var(--green);opacity:.12;
+  clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%)}
+.hero__grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:3.5rem 0 4rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1.5px solid #cfe7ee;color:var(--teal-d);border-radius:999px;padding:.45rem .9rem;font-weight:800;font-size:.9rem}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.4rem);margin:1.1rem 0 1rem;color:var(--navy);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--green-d)}
+.lede{font-size:1.15rem;max-width:33rem;margin:0 0 1.75rem;color:var(--ink2)}
+.actions{display:flex;flex-wrap:wrap;gap:.85rem}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.75rem 0 0;padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid #dcecf0;border-radius:14px;padding:.6rem .85rem;font-weight:800;font-size:.95rem;color:var(--navy)}
+.facts a{text-decoration:none}
+.stars{color:#f5b301;letter-spacing:.05em;font-family:system-ui,sans-serif}
+.hero__media{position:relative;margin:0}
+.hero__media img{width:100%;aspect-ratio:1/1.02;object-fit:cover;border-radius:var(--r-lg);box-shadow:0 30px 60px -30px rgba(11,58,79,.55)}
+.badge{position:absolute;left:-1.25rem;bottom:1.75rem;display:flex;align-items:center;gap:.75rem;background:#fff;border-radius:18px;padding:.85rem 1.1rem;box-shadow:0 16px 40px -12px rgba(11,58,79,.45)}
+.badge b{font:800 2rem/1 var(--display);color:var(--navy)}
+.badge span{font-size:.85rem;font-weight:700;color:var(--ink2);line-height:1.3}
+.plus{position:absolute;right:1.25rem;top:1.25rem;width:3.4rem;height:3.4rem;border-radius:14px;background:var(--green);display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px -8px rgba(70,150,31,.7)}
+.plus svg{width:1.9rem;height:1.9rem}
+section{scroll-margin-top:4.5rem}
+.head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{font:800 .85rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--green-d);margin:0 0 .75rem}
+.head h2{font-size:clamp(2rem,4vw,3rem);color:var(--navy)}
+.head p{color:var(--ink2);margin:.75rem 0 0;font-size:1.05rem}
+.picker{padding:4.5rem 0 4rem}
+.group{font:800 .95rem/1 var(--body);color:var(--teal-d);margin:0 0 .9rem;display:flex;align-items:center;gap:.6rem}
+.group::after{content:"";flex:1;height:1.5px;background:#dcecf0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;margin:0 0 2rem;padding:0}
+.tiles--shop{grid-template-columns:repeat(2,1fr)}
+.tile{display:flex;align-items:center;gap:1rem;height:100%;padding:1.1rem 1.15rem;background:#fff;border-radius:var(--r);text-decoration:none;border:2px solid #e1eef2;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s}
+.tile:hover{transform:translateY(-3px);border-color:var(--teal);box-shadow:0 14px 30px -16px rgba(14,111,134,.55)}
+.tile:active{transform:scale(.98)}
+.ico{width:3.4rem;height:3.4rem;border-radius:16px;display:grid;place-items:center;flex:none;color:#fff;background:var(--teal)}
+.ico svg{width:1.75rem;height:1.75rem}
+.tile--shop .ico{background:var(--green)}
+.tile h3{font-size:1.25rem;color:var(--navy)}
+.tile p{margin:.15rem 0 0;color:var(--ink2);font-size:.93rem;line-height:1.4}
+.tile .go{margin-left:auto;color:var(--teal-d);flex:none}
+.note{font-size:.85rem;color:var(--ink2);margin:0}
+.band{padding:4.5rem 0}
+.band--mint{background:var(--mint)}
+.band--sky{background:var(--sky)}
+.band__grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.band--flip .band__media{order:2}
+.band__media{margin:0;position:relative}
+.band__media img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r-lg)}
+.band__media .tag{position:absolute;left:1rem;top:1rem;background:#fff;color:var(--navy);border-radius:999px;padding:.5rem 1rem;font:800 .9rem/1 var(--body)}
+.band h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--navy);margin-bottom:1rem}
+.band p{color:var(--ink2);margin:0 0 1.25rem}
+.checks{list-style:none;padding:0;margin:0 0 1.75rem;display:grid;gap:.65rem}
+.checks li{display:flex;gap:.7rem;align-items:flex-start;font-weight:700}
+.checks li::before{content:"";flex:none;width:1.4rem;height:1.4rem;margin-top:.1rem;border-radius:7px;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/70% no-repeat}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.75rem;padding:0;list-style:none}
+.chips li{background:#fff;border-radius:999px;padding:.5rem .95rem;font-weight:800;font-size:.92rem;color:var(--green-d);border:1.5px solid #cde9d6}
+.steps{padding:4.5rem 0;background:var(--navy);color:#fff}
+.steps .head h2{color:#fff}.steps .eyebrow{color:#9be06e}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;counter-reset:s}
+.steps li{background:rgba(255,255,255,.07);border-radius:var(--r);padding:1.5rem;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:3rem;height:3rem;border-radius:14px;background:var(--green);color:#fff;font:800 1.5rem/1 var(--display);margin-bottom:1rem}
+.steps h3{font-size:1.4rem;margin-bottom:.4rem}.steps p{margin:0;color:#fff}
+.visit{padding:4.5rem 0}
+.sede{display:grid;grid-template-columns:.9fr 1.1fr;background:#fff;border-radius:var(--r-lg);overflow:hidden;border:2px solid #e1eef2}
+.sede__info{padding:2rem}
+.sede h3{font-size:1.9rem;color:var(--navy)}
+.addr{font-size:1.15rem;font-weight:800;margin:.5rem 0 1.25rem}
+.rows{margin:0 0 1.5rem;padding:0;list-style:none}
+.rows li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid #e6f0f3}
+.rows b{color:var(--navy)}
+.sede__map{min-height:22rem;background:var(--sky)}
+.sede__map iframe{width:100%;height:100%;min-height:22rem;border:0;display:block}
+.rev{padding:0 0 4.5rem}
+.rev__card{display:grid;grid-template-columns:auto 1fr auto;gap:2.5rem;align-items:center;background:linear-gradient(120deg,var(--teal-d),var(--teal));border-radius:var(--r-lg);padding:2.25rem 2.5rem;color:#fff}
+.rev__big{font:800 5.5rem/.85 var(--display)}
+.rev__card .stars{font-size:1.6rem;display:block;margin-top:.35rem;color:#ffd34d}
+.rev__card h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.rev__card p{margin:.4rem 0 0;font-weight:700}
+.closing{background:var(--green);color:#fff;padding:4.5rem 0;text-align:center}
+.closing h2{font-size:clamp(2.2rem,5vw,3.5rem);margin-bottom:.75rem;color:#fff}
+.closing p{margin:0 auto 2rem;max-width:34rem;font-weight:600}
+.closing .actions{justify-content:center}
+.closing .btn--teal{background:var(--navy);box-shadow:0 5px 0 #06222f}
+.foot{background:var(--navy);color:#d6ebf1;padding:2.5rem 0 3rem;font-size:.88rem}
+.foot .logo{color:#fff;margin-bottom:.75rem}.foot .logo em{color:#9be06e}
+.foot p{margin:.35rem 0}.foot a{color:#fff}
+.mbar{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:30;display:none;gap:.5rem;padding:.5rem;border-radius:20px;background:var(--navy);box-shadow:0 12px 30px rgba(11,58,79,.4)}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:3rem;border-radius:14px;text-decoration:none;font-weight:800;color:#fff;font-size:.95rem}
+.mbar a.wa{background:var(--green);flex:1.4}
+@media (prefers-reduced-motion:no-preference){
+  .js [data-in]{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .js .in[data-in]{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){
+  .nav{display:none}.top__bar .btn{margin-left:auto}
+  .hero__grid,.band__grid,.sede{grid-template-columns:1fr}
+  .hero__grid{padding:1.75rem 0 3.5rem;gap:2rem}
+  .hero__media{max-width:26rem;width:100%;margin-inline:auto}
+  .hero__media img{aspect-ratio:4/3.2}
+  .badge{left:.75rem;bottom:.75rem}
+  .band--flip .band__media{order:0}
+  .steps ol{grid-template-columns:1fr}
+  .rev__card{grid-template-columns:auto 1fr;gap:1.25rem 1.5rem;padding:1.75rem}
+  .rev__card .btn{grid-column:1/-1}
+  .mbar{display:flex}.foot{padding-bottom:7rem}
+  .ribbon .l{display:none}.ribbon .s{display:inline}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 2rem)}
+  .tiles,.tiles--shop{grid-template-columns:1fr;gap:.6rem}
+  .tile{padding:.85rem .95rem}
+  .ico{width:3rem;height:3rem}.ico svg{width:1.5rem;height:1.5rem}
+  .actions .btn{flex:1 1 100%}
+  .sede__info{padding:1.5rem}
+  .rev__big{font-size:4.2rem}
+  .top__bar .btn span{display:none}.top__bar .btn{padding:.55rem .8rem}
+  .logo{font-size:1.3rem}
+}
+</style>
 </head>
 <body>
-<p class="ribbon"><span class="r-long">Propuesta de web para Animal Center · versión demo</span><span class="r-short">Versión demo</span></p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path fill="currentColor" d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+<symbol id="steth" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10" r="2"/></g></symbol>
+<symbol id="syringe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4M17 7l-9.5 9.5L4 17l.5-3.5L14 4M15 3l6 6M9 11l2 2M12 8l2 2M4 17l-2 5 5-2"/></g></symbol>
+<symbol id="scalpel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21 14 10M14 10l3-3c2-2 4.5-1.5 4.5-1.5S22 8 20 10l-6 6-3-3"/></g></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/><path d="M8.5 12h2l1-2 1.5 4 1-2h1.5"/></g></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 12c1.5-3 3-3 4.5 0s3 3 4.5 0 3-3 3-3"/></g></symbol>
+<symbol id="pill" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="m9.5 8.5 5 7"/></g></symbol>
+<symbol id="bowl" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18l-2 7H5l-2-7Z"/><circle cx="9" cy="8" r="1.3"/><circle cx="13" cy="7" r="1.3"/><circle cx="16" cy="9" r="1.1"/></g></symbol>
+<symbol id="bed" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c0-3 2-5 5-5h8c3 0 5 2 5 5v3H3v-3Z"/><path d="M7 14h10"/></g></symbol>
+</svg>
+
+<p class="ribbon"><span class="l">Propuesta de web para Animal Center · versión demo</span><span class="s">Versión demo</span></p>
+
 <header class="top"><div class="wrap top__bar">
-  <a class="brand" href="#">Animal Center</a>
-  <nav class="top__nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#resenas">Reseñas</a><a href="#ubicacion">Ubicación</a></nav>
-  <a class="btn btn--small" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quisiera%20informaci%C3%B3n%20y%20agendar%20una%20cita." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="icons.svg#wa"/></svg><span>WhatsApp</span></a>
+  <a class="logo" href="#" aria-label="Animal Center, inicio"><svg class="cross" aria-hidden="true" style="color:var(--green)"><use href="#cross"/></svg><span><em>Animal</em> Center</span></a>
+  <nav class="nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#petshop">Petshop</a><a href="#ubicacion">Ubicación</a></nav>
+  <a class="btn btn--green btn--sm" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg><span>Agendar cita</span></a>
 </div></header>
+
 <main>
-<section class="hero hero--type"><div class="wrap"><p class="kicker" data-enter>Veterinaria · Manuel Seoane, Trujillo</p><h1 data-enter>Para los que mueven la cola. Y para los que ronronean.</h1><div class="hero__row"><figure class="hero__media" data-enter><img class="" src="img/photo-f123229628.webp" srcset="img/photo-f123229628-500.webp 500w, img/photo-f123229628-960.webp 960w, img/photo-f123229628.webp 1280w" sizes="(max-width: 760px) 100vw, 60vw" alt="Perro golden retriever con un palo en la boca" fetchpriority="high" decoding="async" data-source="stand-in"></figure><div class="hero__side"><p class="lede" data-enter>Consultas, vacunas, cirugía y baños en Manuel Seoane 899. Escríbenos y coordinamos la atención.</p><div class="actions" data-enter><a class="btn btn--primary" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quisiera%20informaci%C3%B3n%20y%20agendar%20una%20cita." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="icons.svg#wa"/></svg><span>Agendar por WhatsApp</span></a><a class="btn btn--ghost" href="tel:+51947542152"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>+51 947 542 152</span></a></div><div data-enter><a class="rating" href="https://maps.google.com/?cid=2142881500650953963" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="4,5 de 5 estrellas"><span class="stars__bg">★★★★★</span><span class="stars__fg" style="width:90%">★★★★★</span></span><strong>4,5</strong><span>· 77 reseñas en Google</span></a></div></div></div></div></section>
-<section class="services" id="servicios"><div class="wrap services__grid">
-      <div class="services__head"><h2>Servicios</h2><p class="note">Servicios referenciales del rubro: se ajustan con Animal Center antes de publicar.</p><figure class="services__media"><img class="" src="img/photo-f194443103-960.webp" srcset="img/photo-f194443103-500.webp 500w, img/photo-f194443103-960.webp 960w" sizes="(max-width: 760px) 100vw, 40vw" alt="Perro negro sentado en el jardín" loading="lazy" decoding="async" data-source="stand-in"></figure></div>
-      <ol class="services__list"><li><span class="num">01</span><div><h3>Consulta general</h3><p>Revisión completa, diagnóstico y plan de tratamiento para perros y gatos.</p></div></li><li><span class="num">02</span><div><h3>Vacunas y desparasitación</h3><p>Calendario al día desde cachorro, con recordatorio de la próxima dosis.</p></div></li><li><span class="num">03</span><div><h3>Cirugía y esterilización</h3><p>Procedimientos programados con evaluación previa y control posoperatorio.</p></div></li><li><span class="num">04</span><div><h3>Laboratorio</h3><p>Análisis de sangre, orina y otros exámenes para decidir con datos.</p></div></li><li><span class="num">05</span><div><h3>Baño y peluquería</h3><p>Baño medicado o de rutina y corte según la raza.</p></div></li><li><span class="num">06</span><div><h3>Farmacia y alimentos</h3><p>Medicamentos recetados y alimento balanceado sin salir de la clínica.</p></div></li></ol>
-    </div></section>
-<section class="gallery" aria-label="Fotos"><div class="wrap gallery__grid g2"><figure><img class="" src="img/photo-f73471816.webp" srcset="img/photo-f73471816-500.webp 500w, img/photo-f73471816-960.webp 960w, img/photo-f73471816.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" alt="Gato atigrado mirando de frente" loading="lazy" decoding="async" data-source="stand-in"></figure><figure><img class="" src="img/photo-f7638456.webp" srcset="img/photo-f7638456-500.webp 500w, img/photo-f7638456-960.webp 960w, img/photo-f7638456.webp 1280w" sizes="(max-width: 760px) 100vw, 33vw" alt="Gatito negro echado" loading="lazy" decoding="async" data-source="stand-in"></figure></div></section>
-<section class="reviews" id="resenas"><div class="wrap reviews__grid">
-      <div class="reviews__score"><span class="big">4,5</span><span class="stars" role="img" aria-label="4,5 de 5 estrellas"><span class="stars__bg">★★★★★</span><span class="stars__fg" style="width:90%">★★★★★</span></span></div>
-      <div class="reviews__text"><h2>77 personas ya nos calificaron en Google.</h2>
-        <p>Lee lo que dicen quienes ya nos visitaron y deja tu opinión después de tu cita.</p>
-        <a class="link" href="https://maps.google.com/?cid=2142881500650953963" target="_blank" rel="noopener">Leer las reseñas en Google Maps</a></div>
-    </div></section>
-<section class="visit" id="ubicacion"><div class="wrap visit__grid">
-      <div class="visit__text"><h2>Visítanos</h2>
-        <p class="address">Manuel Seoane 899</p>
-        <p class="district">Trujillo, La Libertad</p>
-        <dl class="facts"><div><dt>Horario</dt><dd>[Por confirmar con el negocio]</dd></div><div><dt>Teléfono</dt><dd><a href="tel:+51947542152">+51 947 542 152</a></dd></div></dl>
-        <div class="actions"><a class="btn btn--ghost" href="https://maps.google.com/?cid=2142881500650953963" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="icons.svg#pin"/></svg><span>Cómo llegar</span></a></div>
+<section class="hero"><div class="wrap hero__grid">
+  <div>
+    <span class="chip" data-in><svg class="i" aria-hidden="true"><use href="#cross"/></svg>Veterinaria y petshop · Manuel Seoane 899</span>
+    <h1 data-in>Salud, cariño y todo lo que <em>tu mascota necesita.</em></h1>
+    <p class="lede" data-in>Consulta, vacunas, esterilización y cirugía, más alimento y accesorios en el mismo lugar. Escríbenos por WhatsApp y coordinamos su atención.</p>
+    <div class="actions" data-in>
+      <a class="btn btn--green" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Agendar por WhatsApp</a>
+      <a class="btn btn--ghost" href="tel:+51947542152"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>Llamar</a>
+    </div>
+    <ul class="facts" data-in>
+      <li><a href="https://maps.google.com/?cid=2142881500650953963" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> 4,5 · 77 reseñas en Google</a></li>
+      <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg><a href="#ubicacion">Manuel Seoane 899, Trujillo</a></li>
+    </ul>
+  </div>
+  <figure class="hero__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Golden_Retriever_Chewing_A_Stick.jpg/960px-Golden_Retriever_Chewing_A_Stick.jpg" alt="Perro golden retriever con un palo en la boca" fetchpriority="high" decoding="async">
+    <span class="plus" aria-hidden="true"><svg><use href="#cross"/></svg></span>
+    <span class="badge"><b>4,5</b><span><span class="stars" aria-hidden="true">★★★★★</span><br>77 reseñas en Google</span></span>
+  </figure>
+</div></section>
+
+<section class="picker" id="servicios"><div class="wrap">
+  <div class="head" data-in>
+    <p class="eyebrow">Servicios</p>
+    <h2>¿En qué te ayudamos hoy?</h2>
+    <p>Toca una opción y se abre WhatsApp con tu consulta ya escrita.</p>
+  </div>
+  <p class="group">Veterinaria</p>
+  <ul class="tiles">
+    <li data-in><a class="tile" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20consulta." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#steth"/></svg></span><span><h3>Consulta</h3><p>Revisión, diagnóstico y tratamiento.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20completar%20las%20vacunas%20de%20mi%20mascota." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#syringe"/></svg></span><span><h3>Vacunación</h3><p>Su esquema de vacunas al día.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20informaci%C3%B3n%20sobre%20esterilizaci%C3%B3n." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#heart"/></svg></span><span><h3>Esterilización</h3><p>Perros y gatos, con evaluación previa.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20consultar%20por%20una%20cirug%C3%ADa." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#scalpel"/></svg></span><span><h3>Cirugía</h3><p>Procedimientos con control posoperatorio.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20ecograf%C3%ADa." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#wave"/></svg></span><span><h3>Ecografía</h3><p>Diagnóstico por imagen.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+    <li data-in><a class="tile" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20desparasitar%20a%20mi%20mascota." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#pill"/></svg></span><span><h3>Desparasitación</h3><p>Interna y externa, según su peso.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+  </ul>
+  <p class="group">Petshop</p>
+  <ul class="tiles tiles--shop">
+    <li data-in><a class="tile tile--shop" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20consultar%20por%20alimento%20o%20arena." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#bowl"/></svg></span><span><h3>Alimento y arena</h3><p>Para perros y gatos.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+    <li data-in><a class="tile tile--shop" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20consultar%20por%20camas%20y%20rascadores." target="_blank" rel="noopener"><span class="ico"><svg aria-hidden="true"><use href="#bed"/></svg></span><span><h3>Camas y rascadores</h3><p>Accesorios para su descanso y juego.</p></span><svg class="i go" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+  </ul>
+  <p class="note">[PENDIENTE] Servicios referenciales: se confirman con Animal Center antes de publicar.</p>
+</div></section>
+
+<section class="band band--mint"><div class="wrap band__grid">
+  <figure class="band__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Portrait_og_black_dog_in_the_garden.jpg/960px-Portrait_og_black_dog_in_the_garden.jpg" alt="Perro negro sentado en el jardín" style="object-position:50% 85%" loading="lazy" decoding="async">
+    <span class="tag">Vacunación</span>
+  </figure>
+  <div data-in>
+    <p class="eyebrow">Prevención</p>
+    <h2>Sus vacunas al día lo protegen todo el año.</h2>
+    <p>Completar el esquema de vacunación previene enfermedades graves. Revisamos su carné y te decimos qué le toca y cuándo.</p>
+    <ul class="checks">
+      <li>Vacunas para cachorros, adultos y gatos</li>
+      <li>Desparasitación según su peso</li>
+      <li>Recordatorio de la próxima dosis</li>
+    </ul>
+    <a class="btn btn--teal" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20revisar%20las%20vacunas%20de%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Revisar sus vacunas</a>
+  </div>
+</div></section>
+
+<section class="band band--flip" id="petshop"><div class="wrap band__grid">
+  <figure class="band__media" data-in>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Domestic_Cat_Face_Shot.jpg/960px-Domestic_Cat_Face_Shot.jpg" alt="Gato atigrado mirando de frente" loading="lazy" decoding="async">
+    <span class="tag">Petshop</span>
+  </figure>
+  <div data-in>
+    <p class="eyebrow">Petshop</p>
+    <h2>Lo que necesita en casa, al salir de su cita.</h2>
+    <p>Pregúntanos por stock y precios por WhatsApp y te lo separamos.</p>
+    <ul class="chips"><li>Alimento para perros</li><li>Alimento para gatos</li><li>Arena para gatos</li><li>Camas y casas</li><li>Rascadores</li><li>Accesorios</li></ul>
+    <a class="btn btn--teal" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20consultar%20por%20productos%20del%20petshop." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Consultar stock</a>
+  </div>
+</div></section>
+
+<section class="steps"><div class="wrap">
+  <div class="head" data-in><p class="eyebrow">Así de fácil</p><h2>Tu cita en tres pasos</h2></div>
+  <ol>
+    <li data-in><h3>Escríbenos</h3><p>Por WhatsApp o llamada, cuéntanos qué necesita tu mascota.</p></li>
+    <li data-in><h3>Elige el día</h3><p>Te damos los horarios libres y separas el que te acomode.</p></li>
+    <li data-in><h3>Te esperamos</h3><p>En Manuel Seoane 899. Si es su primera visita, trae su carné de vacunas.</p></li>
+  </ol>
+</div></section>
+
+<section class="visit" id="ubicacion"><div class="wrap">
+  <div class="head" data-in><p class="eyebrow">Ubicación</p><h2>Visítanos en Trujillo</h2></div>
+  <div class="sede" data-in>
+    <div class="sede__info">
+      <h3>Animal Center</h3>
+      <p class="addr">Manuel Seoane 899, Trujillo</p>
+      <ul class="rows">
+        <li><span>Horario</span><b>[Por confirmar con el negocio]</b></li>
+        <li><span>Teléfono y WhatsApp</span><b><a href="tel:+51947542152">947 542 152</a></b></li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn--teal" href="https://maps.google.com/?cid=2142881500650953963" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+        <a class="btn btn--green" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
       </div>
-      <div class="visit__map"><iframe title="Mapa de Animal Center Veterinaria" src="https://maps.google.com/maps?q=Animal%20Center%20Veterinaria%2C%20Manuel%20Seoane%20899%2C%20Trujillo&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    </div></section>
-<section class="closing" id="contacto"><div class="wrap closing__grid">
-      <h2>¿Agendamos tu cita?</h2>
-      <div><div class="actions"><a class="btn btn--primary" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quisiera%20informaci%C3%B3n%20y%20agendar%20una%20cita." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="icons.svg#wa"/></svg><span>Agendar por WhatsApp</span></a><a class="btn btn--ghost" href="tel:+51947542152"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>+51 947 542 152</span></a></div><div class="socials"><a class="social" href="https://www.instagram.com/animal_center_veterinaria/" target="_blank" rel="noopener" aria-label="Instagram de Animal Center"><svg aria-hidden="true"><use href="icons.svg#ig"/></svg><span>Instagram</span></a></div></div>
-    </div></section>
+    </div>
+    <div class="sede__map"><iframe title="Mapa de Animal Center Veterinaria" src="https://maps.google.com/maps?q=Animal%20Center%20Veterinaria%2C%20Manuel%20Seoane%20899%2C%20Trujillo&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+  <div class="rev__card" data-in>
+    <span class="rev__big">4,5<span class="stars" role="img" aria-label="4,5 de 5 estrellas">★★★★★</span></span>
+    <div><h2>77 familias ya nos calificaron en Google.</h2><p>Lee sus opiniones y deja la tuya después de tu visita.</p></div>
+    <a class="btn btn--green" href="https://maps.google.com/?cid=2142881500650953963" target="_blank" rel="noopener">Leer reseñas</a>
+  </div>
+</div></section>
+
+<section class="closing"><div class="wrap">
+  <h2 data-in>¿Agendamos su cita?</h2>
+  <p data-in>Escríbenos y te respondemos por WhatsApp con los horarios disponibles.</p>
+  <div class="actions" data-in>
+    <a class="btn btn--teal" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Agendar por WhatsApp</a>
+    <a class="btn btn--white" href="tel:+51947542152"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>Llamar al 947 542 152</a>
+  </div>
+</div></section>
 </main>
-<footer class="foot"><div class="wrap foot__grid">
-  <p class="brand">Animal Center</p>
+
+<footer class="foot"><div class="wrap">
+  <p class="logo"><svg class="cross" aria-hidden="true" style="color:#9be06e"><use href="#cross"/></svg><span><em>Animal</em> Center</span></p>
   <p>Animal Center Veterinaria · Manuel Seoane 899, Trujillo</p>
-  <p class="small">Demo de propuesta, no es la web oficial del negocio. Servicios y horarios referenciales. Fotos de referencia (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Golden_Retriever_Chewing_A_Stick.jpg" target="_blank" rel="noopener">Cheetyuh</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Portrait_og_black_dog_in_the_garden.jpg" target="_blank" rel="noopener">Shixart1985</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Domestic_Cat_Face_Shot.jpg" target="_blank" rel="noopener">Augustus Binu : flickr</a> (CC BY-SA 3.0), <a href="https://commons.wikimedia.org/wiki/File:Black_kitten_July_August_2009-1.jpg" target="_blank" rel="noopener">Alvesgaspar</a> (CC BY-SA 3.0).</p>
+  <p>Demo de propuesta, no es la web oficial del negocio. [PENDIENTE] Logo oficial, redes sociales y fotos propias. Fotos de referencia (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Golden_Retriever_Chewing_A_Stick.jpg" target="_blank" rel="noopener">Cheetyuh</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Portrait_og_black_dog_in_the_garden.jpg" target="_blank" rel="noopener">Shixart1985</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Domestic_Cat_Face_Shot.jpg" target="_blank" rel="noopener">Augustus Binu : flickr</a> (CC BY-SA 3.0).</p>
 </div></footer>
-<nav class="mbar" aria-label="Contacto rápido"><a href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quisiera%20informaci%C3%B3n%20y%20agendar%20una%20cita." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="icons.svg#wa"/></svg><span>WhatsApp</span></a><a href="tel:+51947542152"><svg aria-hidden="true"><use href="icons.svg#tel"/></svg><span>Llamar</span></a></nav>
+
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="wa" href="https://wa.me/51947542152?text=Hola%20Animal%20Center%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+  <a href="tel:+51947542152"><svg class="i" aria-hidden="true"><use href="#tel"/></svg>Llamar</a>
+  <a href="#ubicacion"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Ubicación</a>
+</nav>
+
 <script>
-document.documentElement.classList.add('js');
-requestAnimationFrame(()=>document.documentElement.classList.add('ready'));
+(function(){
+  document.documentElement.classList.add('js');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('[data-in]').forEach(function(n){io.observe(n)});
+  }else{document.querySelectorAll('[data-in]').forEach(function(n){n.classList.add('in')})}
+})();
 </script>
 </body>
 </html>
